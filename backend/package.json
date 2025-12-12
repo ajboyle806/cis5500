@@ -1,0 +1,17 @@
+{
+  "name": "final5500-backend",
+  "version": "1.0.0",
+  "description": "Express API for NFL analytics project (Group 48)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "NODE_ENV=production node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  }
+}
